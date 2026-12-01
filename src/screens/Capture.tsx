@@ -7,8 +7,9 @@ import { Glass } from '../ui/Glass';
 import { bankPackages, banks } from '../ui/theme';
 
 export function Capture({ accounts, token }: { accounts: Account[]; token: string }) {
-  if (Platform.OS === 'ios') return <Iphone accounts={accounts} token={token} />;
-  return <Android accounts={accounts} token={token} />;
+  // Atajos funciona desde iPhone, también cuando se usa la versión web en Safari.
+  if (Platform.OS === 'android') return <Android accounts={accounts} token={token} />;
+  return <Iphone accounts={accounts} token={token} />;
 }
 
 const newCaptureToken = (token: string) =>
