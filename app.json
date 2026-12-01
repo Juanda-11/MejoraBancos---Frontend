@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "MejoraBancos",
+    "slug": "mejorabancos",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mejorabancos.app"
+    },
+    "android": {
+      "package": "com.mejorabancos.app",
+      "allowBackup": false,
+      "adaptiveIcon": {
+        "backgroundColor": "#E1D4C2",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-font",
+      "expo-build-properties"
+    ]
+  }
+}
